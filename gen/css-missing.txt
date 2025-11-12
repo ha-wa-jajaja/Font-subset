@@ -1,0 +1,83 @@
+KozGoPro-ExtraLight : Adobe
+KozGoPro-Light : Adobe
+KozGoPro-Regular : Adobe
+KozGoPro-Regular : Adobe
+KozGoPro-Medium : Adobe
+KozGoPro-Bold : Adobe
+KozGoPro-Heavy : Adobe
+KozGoPr6N-ExtraLight : Adobe
+KozGoPr6N-Light : Adobe
+KozGoPr6N-Regular : Adobe
+KozGoPr6N-Regular : Adobe
+KozGoPr6N-Medium : Adobe
+KozGoPr6N-Bold : Adobe
+KozGoPr6N-Heavy : Adobe
+KozGoPro-ExtraLight : Adobe
+KozGoPro-Light : Adobe
+KozGoPro-Regular : Adobe
+KozGoPro-Regular : Adobe
+KozGoPro-Medium : Adobe
+KozGoPro-Bold : Adobe
+KozGoPro-Heavy : Adobe
+HeiseiKakuGoStd-W3 : No Font
+HeiseiKakuGoStd-W5 : No Font
+KozGoPro-ExtraLight : Adobe
+KozGoPro-Light : Adobe
+KozGoPro-Regular : Adobe
+KozGoPro-Medium : Adobe
+KozGoPro-Bold : Adobe
+KozGoPro-Heavy : Adobe
+KozMinPro-Light : Adobe
+KozMinPro-Regular : Adobe
+KozMinPro-Medium : Adobe
+KozMinPro-Bold : Adobe
+KozMinPro-Heavy : Adobe
+KozGoPr6N-ExtraLight : Adobe
+KozGoPr6N-Light : Adobe
+KozGoPr6N-Regular : Adobe
+KozGoPr6N-Medium : Adobe
+KozGoPr6N-Bold : Adobe
+KozGoPr6N-Heavy : Adobe
+KozMinPr6N-ExtraLight : Adobe
+KozMinPr6N-Light : Adobe
+KozMinPr6N-Regular : Adobe
+KozMinPr6N-Medium : Adobe
+KozMinPr6N-Bold : Adobe
+KozMinPr6N-Heavy : Adobe
+Toppan-BunkyuMinchoPr6N-R : No Font
+KozGoPr6N-Medium : Adobe
+KozGoPr6N-Medium : Adobe
+KozGoPr6N-Bold : Adobe
+ShipporiMincho-Regular : Adobe
+ShipporiMincho-Medium : Adobe
+ShipporiMincho-SemiBold : Adobe
+ShipporiMincho-Bold : Adobe
+ShipporiMincho-ExtraBold : Adobe
+ShipporiMincho-Regular : Adobe
+ShipporiMincho-Regular : Adobe
+K-Gothic : No Font
+HuiFont : No Font
+APJapanesefont : No Font
+Mushin : No Font
+SourceHanSerifTW-ExtraLight : No Font
+SourceHanSerifTW-Light : No Font
+SourceHanSerifTW-Regular : No Font
+SourceHanSerifTW-Medium : No Font
+SourceHanSerifTW-SemiBold : No Font
+SourceHanSerifTW-Bold : No Font
+SourceHanSerifTW-Heavy : No Font
+SourceHanSerifTW-Light : No Font
+SourceHanSerifTW-Regular : No Font
+SourceHanSerifTW-Medium : No Font
+SourceHanSerifTW-SemiBold : No Font
+SourceHanSerifTW-Bold : No Font
+SourceHanSerifTW-Heavy : No Font
+ARFangXinShuH7B5Std-HV : Adobe
+SourceHanSerifTW-Light : No Font
+SourceHanSerifTW-Regular : No Font
+SourceHanSerifTW-Medium : No Font
+SourceHanSerifTW-SemiBold : No Font
+SourceHanSerifTW-Bold : No Font
+SourceHanSerifTW-Heavy : No Font
+MantouSans : No Font
+jp-openhuninn-2.0 : No Font

@@ -1,0 +1,2653 @@
+
+                @font-face {
+                    font-family: 'SourceHanSerif-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSerif-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTC-ExtraLight {
+                    font-family: 'SourceHanSerif-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Light';
+                    src: url('~/assets/font-subset/SourceHanSerif-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTC-Light {
+                    font-family: 'SourceHanSerif-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerif-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTC-Regular {
+                    font-family: 'SourceHanSerif-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Medium';
+                    src: url('~/assets/font-subset/SourceHanSerif-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTC-Medium {
+                    font-family: 'SourceHanSerif-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-SemiBold';
+                    src: url('~/assets/font-subset/SourceHanSerif-SemiBold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTC-SemiBold {
+                    font-family: 'SourceHanSerif-SemiBold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Bold';
+                    src: url('~/assets/font-subset/SourceHanSerif-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTC-Bold {
+                    font-family: 'SourceHanSerif-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSerif-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTC-Heavy {
+                    font-family: 'SourceHanSerif-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSerif-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTW-ExtraLight {
+                    font-family: 'SourceHanSerif-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Light';
+                    src: url('~/assets/font-subset/SourceHanSerif-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTW-Light {
+                    font-family: 'SourceHanSerif-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerif-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTW-Regular {
+                    font-family: 'SourceHanSerif-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Medium';
+                    src: url('~/assets/font-subset/SourceHanSerif-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTW-Medium {
+                    font-family: 'SourceHanSerif-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-SemiBold';
+                    src: url('~/assets/font-subset/SourceHanSerif-SemiBold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTW-SemiBold {
+                    font-family: 'SourceHanSerif-SemiBold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Bold';
+                    src: url('~/assets/font-subset/SourceHanSerif-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTW-Bold {
+                    font-family: 'SourceHanSerif-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSerif-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerifTW-Heavy {
+                    font-family: 'SourceHanSerif-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSerif-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerif-ExtraLight {
+                    font-family: 'SourceHanSerif-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Light';
+                    src: url('~/assets/font-subset/SourceHanSerif-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerif-Light {
+                    font-family: 'SourceHanSerif-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerif-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerif-Regular {
+                    font-family: 'SourceHanSerif-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Medium';
+                    src: url('~/assets/font-subset/SourceHanSerif-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerif-Medium {
+                    font-family: 'SourceHanSerif-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-SemiBold';
+                    src: url('~/assets/font-subset/SourceHanSerif-SemiBold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerif-SemiBold {
+                    font-family: 'SourceHanSerif-SemiBold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Bold';
+                    src: url('~/assets/font-subset/SourceHanSerif-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerif-Bold {
+                    font-family: 'SourceHanSerif-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSerif-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SourceHanSerif-Heavy {
+                    font-family: 'SourceHanSerif-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Medium';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-jf-openhuninn-2-0 {
+                    font-family: 'GenJyuuGothic-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Medium';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-jf-openhuninn-1-1 {
+                    font-family: 'GenJyuuGothic-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'HeiseiKakuGoStd-W7';
+                    src: url('~/assets/font-subset/HeiseiKakuGoStd-W7_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-HeiseiKakuGoStd-W7 {
+                    font-family: 'HeiseiKakuGoStd-W7', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'HeiseiKakuGoStd-W9';
+                    src: url('~/assets/font-subset/HeiseiKakuGoStd-W9_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-HeiseiKakuGoStd-W9 {
+                    font-family: 'HeiseiKakuGoStd-W9', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'YuGothic-Bold';
+                    src: url('~/assets/font-subset/YuGothic-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-ARFangXinShuH7B5Std-HV {
+                    font-family: 'YuGothic-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'YuGothic-Light';
+                    src: url('~/assets/font-subset/YuGothic-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-YuGothic-Light {
+                    font-family: 'YuGothic-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'YuGothic-Regular';
+                    src: url('~/assets/font-subset/YuGothic-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-YuGothic-Regular {
+                    font-family: 'YuGothic-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'YuGothic-Medium';
+                    src: url('~/assets/font-subset/YuGothic-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-YuGothic-Medium {
+                    font-family: 'YuGothic-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'YuGothic-Bold';
+                    src: url('~/assets/font-subset/YuGothic-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-YuGothic-Bold {
+                    font-family: 'YuGothic-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerif-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-creamfont-1-0-Regular {
+                    font-family: 'SourceHanSerif-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerif-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-creamfont-2-1-Regular {
+                    font-family: 'SourceHanSerif-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Yomogi-Regular';
+                    src: url('~/assets/font-subset/Yomogi-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-Iansui-Regular {
+                    font-family: 'Yomogi-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Thin';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Thin_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKtc-Thin {
+                    font-family: 'SweiGothicCJKjp-Thin', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Light';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKtc-Light {
+                    font-family: 'SweiGothicCJKjp-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-DemiLight';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-DemiLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKtc-DemiLight {
+                    font-family: 'SweiGothicCJKjp-DemiLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Regular';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKtc-Regular {
+                    font-family: 'SweiGothicCJKjp-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Medium';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKtc-Medium {
+                    font-family: 'SweiGothicCJKjp-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Bold';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKtc-Bold {
+                    font-family: 'SweiGothicCJKjp-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Black';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Black_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKtc-Black {
+                    font-family: 'SweiGothicCJKjp-Black', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-ExtraLight';
+                    src: url('~/assets/font-subset/GenJyuuGothic-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-GenJyuuGothic-ExtraLight {
+                    font-family: 'GenJyuuGothic-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Light';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-GenJyuuGothic-Light {
+                    font-family: 'GenJyuuGothic-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Normal';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Normal_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-GenJyuuGothic-Normal {
+                    font-family: 'GenJyuuGothic-Normal', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Regular';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-GenJyuuGothic-Regular {
+                    font-family: 'GenJyuuGothic-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Medium';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-GenJyuuGothic-Medium {
+                    font-family: 'GenJyuuGothic-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Bold';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-GenJyuuGothic-Bold {
+                    font-family: 'GenJyuuGothic-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Heavy';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-GenJyuuGothic-Heavy {
+                    font-family: 'GenJyuuGothic-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Thin';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Thin_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKjp-Thin {
+                    font-family: 'SweiGothicCJKjp-Thin', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Light';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKjp-Light {
+                    font-family: 'SweiGothicCJKjp-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-DemiLight';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-DemiLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKjp-DemiLight {
+                    font-family: 'SweiGothicCJKjp-DemiLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Regular';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKjp-Regular {
+                    font-family: 'SweiGothicCJKjp-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Medium';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKjp-Medium {
+                    font-family: 'SweiGothicCJKjp-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Bold';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKjp-Bold {
+                    font-family: 'SweiGothicCJKjp-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Black';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Black_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-SweiGothicCJKjp-Black {
+                    font-family: 'SweiGothicCJKjp-Black', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Otsutome_font-Bold';
+                    src: url('~/assets/font-subset/Otsutome_font-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-cjkFonts-Regular {
+                    font-family: 'Otsutome_font-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Otsutome_font-Bold';
+                    src: url('~/assets/font-subset/Otsutome_font-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-Otsutome_font-Bold {
+                    font-family: 'Otsutome_font-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: '851MkPOP';
+                    src: url('~/assets/font-subset/851MkPOP_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-851MkPOP {
+                    font-family: '851MkPOP', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Otsutome_font-Bold';
+                    src: url('~/assets/font-subset/Otsutome_font-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-851CHIKARA-DZUYOKU-KANA-A {
+                    font-family: 'Otsutome_font-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: '001Shirokuma-Regular';
+                    src: url('~/assets/font-subset/001Shirokuma-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-001Shirokuma-Regular {
+                    font-family: '001Shirokuma-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Yomogi-Regular';
+                    src: url('~/assets/font-subset/Yomogi-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-Yomogi-Regular {
+                    font-family: 'Yomogi-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Tanuki-Permanent-Marker';
+                    src: url('~/assets/font-subset/Tanuki-Permanent-Marker_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-Tanuki-Permanent-Marker {
+                    font-family: 'Tanuki-Permanent-Marker', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'tsumugi';
+                    src: url('~/assets/font-subset/tsumugi_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-tsumugi {
+                    font-family: 'tsumugi', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTC-Bold';
+                    src: url('~/assets/font-subset/SourceHanSansTC-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-Plain-Bold {
+                    font-family: 'SourceHanSansTC-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'CP-Font';
+                    src: url('~/assets/font-subset/CP-Font_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-CP-Font {
+                    font-family: 'CP-Font', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'JBHGYT';
+                    src: url('~/assets/font-subset/JBHGYT_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-JBHGYT {
+                    font-family: 'JBHGYT', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Thin';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Thin_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-BarlowSemiCondensed-Thin {
+                    font-family: 'SweiGothicCJKjp-Thin', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-DemiLight';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-DemiLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-BarlowSemiCondensed-Light {
+                    font-family: 'SweiGothicCJKjp-DemiLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Medium';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-BarlowSemiCondensed-Medium {
+                    font-family: 'SweiGothicCJKjp-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Medium';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-BarlowSemiCondensed-SemiBold {
+                    font-family: 'SweiGothicCJKjp-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Bold';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-BarlowSemiCondensed-Bold {
+                    font-family: 'SweiGothicCJKjp-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Black';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Black_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-BarlowSemiCondensed-ExtraBold {
+                    font-family: 'SweiGothicCJKjp-Black', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKjp-Black';
+                    src: url('~/assets/font-subset/SweiGothicCJKjp-Black_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-BarlowSemiCondensed-Black {
+                    font-family: 'SweiGothicCJKjp-Black', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'StarLoveMarker';
+                    src: url('~/assets/font-subset/StarLoveMarker_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-StarLoveMarker {
+                    font-family: 'StarLoveMarker', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSerif-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-CrimsonText-Regular {
+                    font-family: 'SourceHanSerif-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Light';
+                    src: url('~/assets/font-subset/SourceHanSerif-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-CrimsonText-Italic {
+                    font-family: 'SourceHanSerif-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerif-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-CrimsonText-SemiBold {
+                    font-family: 'SourceHanSerif-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Medium';
+                    src: url('~/assets/font-subset/SourceHanSerif-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-CrimsonText-SemiBoldItalic {
+                    font-family: 'SourceHanSerif-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Bold';
+                    src: url('~/assets/font-subset/SourceHanSerif-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-CrimsonText-Bold {
+                    font-family: 'SourceHanSerif-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSerif-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-CrimsonText-BoldItalic {
+                    font-family: 'SourceHanSerif-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'CP-Font';
+                    src: url('~/assets/font-subset/CP-Font_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-MantouSans {
+                    font-family: 'CP-Font', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: '001Shirokuma-Regular';
+                    src: url('~/assets/font-subset/001Shirokuma-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-WD-XLLubrifontTC-Regular {
+                    font-family: '001Shirokuma-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Corporate-Logo-Rounded-Bold-ver3';
+                    src: url('~/assets/font-subset/Corporate-Logo-Rounded-Bold-ver3_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-Corporate-Logo-Rounded-Bold-ver3 {
+                    font-family: 'Corporate-Logo-Rounded-Bold-ver3', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothicX-Medium';
+                    src: url('~/assets/font-subset/GenJyuuGothicX-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-GenJyuuGothicX-Medium {
+                    font-family: 'GenJyuuGothicX-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothicX-Bold';
+                    src: url('~/assets/font-subset/GenJyuuGothicX-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-GenJyuuGothicX-Bold {
+                    font-family: 'GenJyuuGothicX-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothicX-Heavy';
+                    src: url('~/assets/font-subset/GenJyuuGothicX-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-GenJyuuGothicX-Heavy {
+                    font-family: 'GenJyuuGothicX-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Jiyucho';
+                    src: url('~/assets/font-subset/Jiyucho_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-Jiyucho {
+                    font-family: 'Jiyucho', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Gyate-Luminescence';
+                    src: url('~/assets/font-subset/Gyate-Luminescence_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-Gyate-Luminescence {
+                    font-family: 'Gyate-Luminescence', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ToronoGlitchSansH1-Heavy';
+                    src: url('~/assets/font-subset/ToronoGlitchSansH1-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-ToronoGlitchSansH1-Heavy {
+                    font-family: 'ToronoGlitchSansH1-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ToronoGlitchSansH2-Heavy';
+                    src: url('~/assets/font-subset/ToronoGlitchSansH2-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-ToronoGlitchSansH2-Heavy {
+                    font-family: 'ToronoGlitchSansH2-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ToronoGlitchSansH3-Heavy';
+                    src: url('~/assets/font-subset/ToronoGlitchSansH3-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-ToronoGlitchSansH3-Heavy {
+                    font-family: 'ToronoGlitchSansH3-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ToronoGlitchSansH4-Heavy';
+                    src: url('~/assets/font-subset/ToronoGlitchSansH4-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .ja-ToronoGlitchSansH4-Heavy {
+                    font-family: 'ToronoGlitchSansH4-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTC-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSansTC-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTC-ExtraLight {
+                    font-family: 'SourceHanSansTC-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTC-Light';
+                    src: url('~/assets/font-subset/SourceHanSansTC-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTC-Light {
+                    font-family: 'SourceHanSansTC-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTC-Normal';
+                    src: url('~/assets/font-subset/SourceHanSansTC-Normal_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTC-Normal {
+                    font-family: 'SourceHanSansTC-Normal', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTC-Regular';
+                    src: url('~/assets/font-subset/SourceHanSansTC-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTC-Regular {
+                    font-family: 'SourceHanSansTC-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTC-Medium';
+                    src: url('~/assets/font-subset/SourceHanSansTC-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTC-Medium {
+                    font-family: 'SourceHanSansTC-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTC-Bold';
+                    src: url('~/assets/font-subset/SourceHanSansTC-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTC-Bold {
+                    font-family: 'SourceHanSansTC-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTC-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSansTC-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTC-Heavy {
+                    font-family: 'SourceHanSansTC-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSansTW-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTW-ExtraLight {
+                    font-family: 'SourceHanSansTW-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Light';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTW-Light {
+                    font-family: 'SourceHanSansTW-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Normal';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Normal_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTW-Normal {
+                    font-family: 'SourceHanSansTW-Normal', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Regular';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTW-Regular {
+                    font-family: 'SourceHanSansTW-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Medium';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTW-Medium {
+                    font-family: 'SourceHanSansTW-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Bold';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTW-Bold {
+                    font-family: 'SourceHanSansTW-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSansTW-Heavy {
+                    font-family: 'SourceHanSansTW-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSans-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSans-ExtraLight {
+                    font-family: 'SourceHanSans-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-Light';
+                    src: url('~/assets/font-subset/SourceHanSans-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSans-Light {
+                    font-family: 'SourceHanSans-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-Normal';
+                    src: url('~/assets/font-subset/SourceHanSans-Normal_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSans-Normal {
+                    font-family: 'SourceHanSans-Normal', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-Regular';
+                    src: url('~/assets/font-subset/SourceHanSans-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSans-Regular {
+                    font-family: 'SourceHanSans-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-Medium';
+                    src: url('~/assets/font-subset/SourceHanSans-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSans-Medium {
+                    font-family: 'SourceHanSans-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-Bold';
+                    src: url('~/assets/font-subset/SourceHanSans-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSans-Bold {
+                    font-family: 'SourceHanSans-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSans-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSans-Heavy {
+                    font-family: 'SourceHanSans-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerifTC-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSerifTC-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSerifTC-ExtraLight {
+                    font-family: 'SourceHanSerifTC-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerifTC-Light';
+                    src: url('~/assets/font-subset/SourceHanSerifTC-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSerifTC-Light {
+                    font-family: 'SourceHanSerifTC-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerifTC-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerifTC-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSerifTC-Regular {
+                    font-family: 'SourceHanSerifTC-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerifTC-Medium';
+                    src: url('~/assets/font-subset/SourceHanSerifTC-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSerifTC-Medium {
+                    font-family: 'SourceHanSerifTC-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerifTC-SemiBold';
+                    src: url('~/assets/font-subset/SourceHanSerifTC-SemiBold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSerifTC-SemiBold {
+                    font-family: 'SourceHanSerifTC-SemiBold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerifTC-Bold';
+                    src: url('~/assets/font-subset/SourceHanSerifTC-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSerifTC-Bold {
+                    font-family: 'SourceHanSerifTC-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerifTC-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSerifTC-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSerifTC-Heavy {
+                    font-family: 'SourceHanSerifTC-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerifTC-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSerifTC-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SourceHanSerif-ExtraLight {
+                    font-family: 'SourceHanSerifTC-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'jf-openhuninn-2.0';
+                    src: url('~/assets/font-subset/jf-openhuninn-2.0_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-jf-openhuninn-2-0 {
+                    font-family: 'jf-openhuninn-2.0', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'jf-openhuninn-1.1';
+                    src: url('~/assets/font-subset/jf-openhuninn-1.1_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-jf-openhuninn-1-1 {
+                    font-family: 'jf-openhuninn-1.1', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-Regular';
+                    src: url('~/assets/font-subset/SourceHanSans-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-HeiseiKakuGoStd-W3 {
+                    font-family: 'SourceHanSans-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-Medium';
+                    src: url('~/assets/font-subset/SourceHanSans-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-HeiseiKakuGoStd-W5 {
+                    font-family: 'SourceHanSans-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-Bold';
+                    src: url('~/assets/font-subset/SourceHanSans-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-HeiseiKakuGoStd-W7 {
+                    font-family: 'SourceHanSans-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSans-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSans-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-HeiseiKakuGoStd-W9 {
+                    font-family: 'SourceHanSans-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSansTW-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPro-ExtraLight {
+                    font-family: 'SourceHanSansTW-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Light';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPro-Light {
+                    font-family: 'SourceHanSansTW-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Regular';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPro-Regular {
+                    font-family: 'SourceHanSansTW-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Medium';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPro-Medium {
+                    font-family: 'SourceHanSansTW-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Bold';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPro-Bold {
+                    font-family: 'SourceHanSansTW-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPro-Heavy {
+                    font-family: 'SourceHanSansTW-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerif-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPro-Light {
+                    font-family: 'SourceHanSerif-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Medium';
+                    src: url('~/assets/font-subset/SourceHanSerif-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPro-Regular {
+                    font-family: 'SourceHanSerif-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-SemiBold';
+                    src: url('~/assets/font-subset/SourceHanSerif-SemiBold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPro-Medium {
+                    font-family: 'SourceHanSerif-SemiBold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Bold';
+                    src: url('~/assets/font-subset/SourceHanSerif-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPro-Bold {
+                    font-family: 'SourceHanSerif-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSerif-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPro-Heavy {
+                    font-family: 'SourceHanSerif-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSansTW-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPr6N-ExtraLight {
+                    font-family: 'SourceHanSansTW-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Light';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPr6N-Light {
+                    font-family: 'SourceHanSansTW-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Regular';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPr6N-Regular {
+                    font-family: 'SourceHanSansTW-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Medium';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPr6N-Medium {
+                    font-family: 'SourceHanSansTW-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Bold';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPr6N-Bold {
+                    font-family: 'SourceHanSansTW-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozGoPr6N-Heavy {
+                    font-family: 'SourceHanSansTW-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-ExtraLight';
+                    src: url('~/assets/font-subset/SourceHanSerif-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPr6N-ExtraLight {
+                    font-family: 'SourceHanSerif-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Light';
+                    src: url('~/assets/font-subset/SourceHanSerif-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPr6N-Light {
+                    font-family: 'SourceHanSerif-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerif-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPr6N-Regular {
+                    font-family: 'SourceHanSerif-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Medium';
+                    src: url('~/assets/font-subset/SourceHanSerif-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPr6N-Medium {
+                    font-family: 'SourceHanSerif-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Bold';
+                    src: url('~/assets/font-subset/SourceHanSerif-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPr6N-Bold {
+                    font-family: 'SourceHanSerif-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSerif-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-KozMinPr6N-Heavy {
+                    font-family: 'SourceHanSerif-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerif-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-Toppan-BunkyuMinchoPr6N-R {
+                    font-family: 'SourceHanSerif-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'jf-jinxuan-fresh2.2-Medium';
+                    src: url('~/assets/font-subset/jf-jinxuan-fresh2.2-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-jf-jinxuan-fresh2-2-Medium {
+                    font-family: 'jf-jinxuan-fresh2.2-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'jf-jinxuan-3.1-Medium';
+                    src: url('~/assets/font-subset/jf-jinxuan-3.1-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-jf-jinxuan-3-1-Medium {
+                    font-family: 'jf-jinxuan-3.1-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'jf-jinxuan-3.1-Bold';
+                    src: url('~/assets/font-subset/jf-jinxuan-3.1-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-jf-jinxuan-3-1-Bold {
+                    font-family: 'jf-jinxuan-3.1-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'YuGothic-Light';
+                    src: url('~/assets/font-subset/YuGothic-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-YuGothic-Light {
+                    font-family: 'YuGothic-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'YuGothic-Regular';
+                    src: url('~/assets/font-subset/YuGothic-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-YuGothic-Regular {
+                    font-family: 'YuGothic-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'YuGothic-Medium';
+                    src: url('~/assets/font-subset/YuGothic-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-YuGothic-Medium {
+                    font-family: 'YuGothic-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'YuGothic-Bold';
+                    src: url('~/assets/font-subset/YuGothic-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-YuGothic-Bold {
+                    font-family: 'YuGothic-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'creamfont-1.0-Regular';
+                    src: url('~/assets/font-subset/creamfont-1.0-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-creamfont-1-0-Regular {
+                    font-family: 'creamfont-1.0-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'creamfont-2.1-Regular';
+                    src: url('~/assets/font-subset/creamfont-2.1-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-creamfont-2-1-Regular {
+                    font-family: 'creamfont-2.1-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Iansui-Regular';
+                    src: url('~/assets/font-subset/Iansui-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-Iansui-Regular {
+                    font-family: 'Iansui-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Regular';
+                    src: url('~/assets/font-subset/SourceHanSerif-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ShipporiMincho-Regular {
+                    font-family: 'SourceHanSerif-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Medium';
+                    src: url('~/assets/font-subset/SourceHanSerif-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ShipporiMincho-Medium {
+                    font-family: 'SourceHanSerif-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-SemiBold';
+                    src: url('~/assets/font-subset/SourceHanSerif-SemiBold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ShipporiMincho-SemiBold {
+                    font-family: 'SourceHanSerif-SemiBold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Bold';
+                    src: url('~/assets/font-subset/SourceHanSerif-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ShipporiMincho-Bold {
+                    font-family: 'SourceHanSerif-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSerif-Heavy';
+                    src: url('~/assets/font-subset/SourceHanSerif-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ShipporiMincho-ExtraBold {
+                    font-family: 'SourceHanSerif-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Thin';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Thin_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKtc-Thin {
+                    font-family: 'SweiGothicCJKtc-Thin', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Light';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKtc-Light {
+                    font-family: 'SweiGothicCJKtc-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-DemiLight';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-DemiLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKtc-DemiLight {
+                    font-family: 'SweiGothicCJKtc-DemiLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Regular';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKtc-Regular {
+                    font-family: 'SweiGothicCJKtc-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Medium';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKtc-Medium {
+                    font-family: 'SweiGothicCJKtc-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Bold';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKtc-Bold {
+                    font-family: 'SweiGothicCJKtc-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Black';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Black_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKtc-Black {
+                    font-family: 'SweiGothicCJKtc-Black', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-ExtraLight';
+                    src: url('~/assets/font-subset/GenJyuuGothic-ExtraLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-GenJyuuGothic-ExtraLight {
+                    font-family: 'GenJyuuGothic-ExtraLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Light';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-GenJyuuGothic-Light {
+                    font-family: 'GenJyuuGothic-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Normal';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Normal_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-GenJyuuGothic-Normal {
+                    font-family: 'GenJyuuGothic-Normal', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Regular';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-GenJyuuGothic-Regular {
+                    font-family: 'GenJyuuGothic-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Medium';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-GenJyuuGothic-Medium {
+                    font-family: 'GenJyuuGothic-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Bold';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-GenJyuuGothic-Bold {
+                    font-family: 'GenJyuuGothic-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Heavy';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-GenJyuuGothic-Heavy {
+                    font-family: 'GenJyuuGothic-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Thin';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Thin_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKjp-Thin {
+                    font-family: 'SweiGothicCJKtc-Thin', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Light';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Light_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKjp-Light {
+                    font-family: 'SweiGothicCJKtc-Light', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-DemiLight';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-DemiLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKjp-DemiLight {
+                    font-family: 'SweiGothicCJKtc-DemiLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Regular';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKjp-Regular {
+                    font-family: 'SweiGothicCJKtc-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Medium';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKjp-Medium {
+                    font-family: 'SweiGothicCJKtc-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Bold';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKjp-Bold {
+                    font-family: 'SweiGothicCJKtc-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Black';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Black_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-SweiGothicCJKjp-Black {
+                    font-family: 'SweiGothicCJKtc-Black', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ChenYuluoyan-Thin';
+                    src: url('~/assets/font-subset/ChenYuluoyan-Thin_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ChenYuluoyan-Thin {
+                    font-family: 'ChenYuluoyan-Thin', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ChenYuluoyan-Thin-Monospaced';
+                    src: url('~/assets/font-subset/ChenYuluoyan-Thin-Monospaced_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ChenYuluoyan-Thin-Monospaced {
+                    font-family: 'ChenYuluoyan-Thin-Monospaced', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'cjkFonts-Regular';
+                    src: url('~/assets/font-subset/cjkFonts-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-cjkFonts-Regular {
+                    font-family: 'cjkFonts-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Otsutome_font-Bold';
+                    src: url('~/assets/font-subset/Otsutome_font-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-Otsutome_font-Bold {
+                    font-family: 'Otsutome_font-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'cjkFonts-Regular';
+                    src: url('~/assets/font-subset/cjkFonts-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-851MkPOP {
+                    font-family: 'cjkFonts-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Otsutome_font-Bold';
+                    src: url('~/assets/font-subset/Otsutome_font-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-851CHIKARA-DZUYOKU-KANA-A {
+                    font-family: 'Otsutome_font-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Otsutome_font-Bold';
+                    src: url('~/assets/font-subset/Otsutome_font-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-001Shirokuma-Regular {
+                    font-family: 'Otsutome_font-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SourceHanSansTW-Medium';
+                    src: url('~/assets/font-subset/SourceHanSansTW-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-Yomogi-Regular {
+                    font-family: 'SourceHanSansTW-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Regular';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-Tanuki-Permanent-Marker {
+                    font-family: 'SweiGothicCJKtc-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ChenYuluoyan-Thin';
+                    src: url('~/assets/font-subset/ChenYuluoyan-Thin_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-tsumugi {
+                    font-family: 'ChenYuluoyan-Thin', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'GenJyuuGothic-Bold';
+                    src: url('~/assets/font-subset/GenJyuuGothic-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-Plain-Bold {
+                    font-family: 'GenJyuuGothic-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Black';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Black_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-CP-Font {
+                    font-family: 'SweiGothicCJKtc-Black', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'JBHGYT';
+                    src: url('~/assets/font-subset/JBHGYT_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-JBHGYT {
+                    font-family: 'JBHGYT', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Thin';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Thin_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-BarlowSemiCondensed-Thin {
+                    font-family: 'SweiGothicCJKtc-Thin', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-DemiLight';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-DemiLight_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-BarlowSemiCondensed-Light {
+                    font-family: 'SweiGothicCJKtc-DemiLight', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Medium';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-BarlowSemiCondensed-Medium {
+                    font-family: 'SweiGothicCJKtc-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Medium';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-BarlowSemiCondensed-SemiBold {
+                    font-family: 'SweiGothicCJKtc-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Bold';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-BarlowSemiCondensed-Bold {
+                    font-family: 'SweiGothicCJKtc-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Black';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Black_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-BarlowSemiCondensed-ExtraBold {
+                    font-family: 'SweiGothicCJKtc-Black', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Black';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Black_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-BarlowSemiCondensed-Black {
+                    font-family: 'SweiGothicCJKtc-Black', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'Tanuki-Permanent-Marker';
+                    src: url('~/assets/font-subset/Tanuki-Permanent-Marker_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-StarLoveMarker {
+                    font-family: 'Tanuki-Permanent-Marker', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'WD-XLLubrifontTC-Regular';
+                    src: url('~/assets/font-subset/WD-XLLubrifontTC-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-WD-XLLubrifontTC-Regular {
+                    font-family: 'WD-XLLubrifontTC-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Bold';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-Corporate-Logo-Rounded-Bold-ver3 {
+                    font-family: 'SweiGothicCJKtc-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Medium';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Medium_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-GenJyuuGothicX-Medium {
+                    font-family: 'SweiGothicCJKtc-Medium', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Bold';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-GenJyuuGothicX-Bold {
+                    font-family: 'SweiGothicCJKtc-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Black';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Black_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-GenJyuuGothicX-Heavy {
+                    font-family: 'SweiGothicCJKtc-Black', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'SweiGothicCJKtc-Bold';
+                    src: url('~/assets/font-subset/SweiGothicCJKtc-Bold_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-Jiyucho {
+                    font-family: 'SweiGothicCJKtc-Bold', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'cjkFonts-Regular';
+                    src: url('~/assets/font-subset/cjkFonts-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-Gyate-Luminescence {
+                    font-family: 'cjkFonts-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'cjkFonts-Regular';
+                    src: url('~/assets/font-subset/cjkFonts-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-HuiFont {
+                    font-family: 'cjkFonts-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'cjkFonts-Regular';
+                    src: url('~/assets/font-subset/cjkFonts-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-APJapanesefont {
+                    font-family: 'cjkFonts-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'WD-XLLubrifontTC-Regular';
+                    src: url('~/assets/font-subset/WD-XLLubrifontTC-Regular_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-Mushin {
+                    font-family: 'WD-XLLubrifontTC-Regular', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ToronoGlitchSansH1-Heavy';
+                    src: url('~/assets/font-subset/ToronoGlitchSansH1-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ToronoGlitchSansH1-Heavy {
+                    font-family: 'ToronoGlitchSansH1-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ToronoGlitchSansH2-Heavy';
+                    src: url('~/assets/font-subset/ToronoGlitchSansH2-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ToronoGlitchSansH2-Heavy {
+                    font-family: 'ToronoGlitchSansH2-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ToronoGlitchSansH3-Heavy';
+                    src: url('~/assets/font-subset/ToronoGlitchSansH3-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ToronoGlitchSansH3-Heavy {
+                    font-family: 'ToronoGlitchSansH3-Heavy', sans-serif;
+                }
+            
+                @font-face {
+                    font-family: 'ToronoGlitchSansH4-Heavy';
+                    src: url('~/assets/font-subset/ToronoGlitchSansH4-Heavy_subset.woff2') format('woff2');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+
+                .zh_TW-ToronoGlitchSansH4-Heavy {
+                    font-family: 'ToronoGlitchSansH4-Heavy', sans-serif;
+                }
+            

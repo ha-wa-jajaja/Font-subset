@@ -1,0 +1,25 @@
+蒙纳简盈富体 : missing font
+MantouSans-Regular : missing font
+蒙纳秀明体 : missing font
+ShipporiMincho-OTF-ExtraBold : missing font
+ShipporiMincho-OTF-Bold : missing font
+CrimsonText-SemiBold : missing font
+TaipeiSansTCBeta-Light : missing font
+mushin : missing font
+ShipporiMincho-OTF-SemiBold : missing font
+ShipporiMincho-OTF-Medium : missing font
+TaipeiSansTCBeta-Bold : missing font
+CrimsonText-Bold : missing font
+HuiFont29 : missing font
+TaipeiSansTCBeta-Regular : missing font
+CrimsonText-Regular : missing font
+CrimsonText-SemiBoldItalic : missing font
+K Gothic : missing font
+蒙纳宋金黑 : missing font
+CrimsonText-BoldItalic : missing font
+chogokubosogothic_5 : missing font
+CrimsonText-Italic : missing font
+蒙纳盈富体 : missing font
+851CHIKARA-DZUYOKU-KANA-A-Regular : missing in whitelist
+QingNiaoHuaGuangYaoTi-2 : missing font
+蒙纳简粗雅丽 : missing font

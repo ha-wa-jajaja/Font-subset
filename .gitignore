@@ -1,0 +1,11 @@
+
+# Ignore __pycache__ directory
+__pycache__/
+
+# Ignore all files in /font directory but keep the directory
+/font/*
+!/font/.gitkeep
+
+# Ignore all files in /gen/subsets directory but keep the directory
+/gen/subsets/*
+!/gen/subsets/.gitkeep
